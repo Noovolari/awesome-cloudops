@@ -24,6 +24,7 @@ This repo is maintained by Noovolari, and the TOPS community
   - [Tools](#tools)
   - [Resources](#resources)
     - [Git/GitOps](#git--gitops)
+- [Git Command Explorer](https://git.gaozih.com/#google_vignette) - Find the right git command quickly.
     - [Docker](#docker)
     - [Guides and Tutorials](#guides-and-tutorials)
       - [APIs](#apis)
